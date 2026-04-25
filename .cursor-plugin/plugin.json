@@ -1,0 +1,13 @@
+{
+  "name": "audit",
+  "displayName": "Audit",
+  "version": "1.0.0",
+  "description": "Periodically reminds the agent to audit itself against project-specific audit docs (*.audit.md).",
+  "author": {
+    "name": "Oleg Rybkin"
+  },
+  "license": "MIT",
+  "category": "developer-tools",
+  "keywords": ["audit", "self-check", "quality"],
+  "hooks": "./hooks/hooks.json"
+}
